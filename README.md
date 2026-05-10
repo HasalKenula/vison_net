@@ -6,7 +6,6 @@
 ![Python](https://img.shields.io/badge/python-≥3.12-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.57.0-FF4B4B.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.21.0-FF6F00.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 </div>
 
