@@ -66,7 +66,7 @@ uv run streamlit run main.py
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/visionai.git
+git clone https://github.com/HasalKenula/vison_net.git
 cd visionai
 
 # Create virtual environment
